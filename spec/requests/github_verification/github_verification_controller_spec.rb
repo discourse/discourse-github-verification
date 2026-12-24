@@ -22,6 +22,7 @@ RSpec.describe GithubVerification::GithubVerificationController do
       SiteSetting.discourse_github_verification_client_id = ""
       expect(make_request).to eq(404)
     end
+
     it "404s when `discourse_github_verification_client_secret` is blank" do
       SiteSetting.discourse_github_verification_client_secret = ""
       expect(make_request).to eq(404)
